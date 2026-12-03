@@ -10,7 +10,7 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: Spillgebees/Blazor.Docs.Sdk/.github/workflows/deploy-docs.yml@dd3212c46cc597a5188f10720dcf622a3d114b49 # main
+    uses: Spillgebees/Blazor.Docs.Sdk/.github/workflows/deploy-docs.yml@1d7596dc656f4328b035a49c0bd63420142bd881 # main
     with:
       docs-project-path: src/Spillgebees.Blazor.Map.Docs/Spillgebees.Blazor.Map.Docs.csproj
       base-href: /Blazor.Map/
